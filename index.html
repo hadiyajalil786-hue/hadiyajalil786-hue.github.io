@@ -46,9 +46,11 @@
   .card h3{font-size:1.3rem;line-height:1.3;margin-bottom:6px}
   .age{color:var(--gold);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;
        letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
-  .btns{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+  .card{scroll-margin-top:16px}
+  .btns{margin:12px 0 16px;display:flex;gap:10px;flex-wrap:wrap}
+  .btns .btn{flex:1;text-align:center}
   .btn{background:var(--gold);color:#1d2b3a;text-decoration:none;font-weight:bold;
-       padding:10px 18px;border-radius:999px;font-family:Helvetica,Arial,sans-serif;font-size:.95rem}
+       padding:14px 18px;border-radius:999px;font-family:Helvetica,Arial,sans-serif;font-size:1.05rem}
   .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
   .tips{background:rgba(248,243,230,.06);border:1px solid rgba(212,175,105,.45);
         border-radius:18px;padding:28px}
@@ -78,44 +80,44 @@
   <p class="lede">Five picture books about kindness, courage, friendship and listening —
   made to be read aloud, again and again.</p>
   <div class="grid">
-    <article class="card">
+    <article class="card" id="octopus">
       <img src="images/octopus.jpg" width="513" height="520" loading="eager" decoding="async" alt="Octopus Has Eight Opinions cover">
       <div class="card-body">
         <h3>Octopus Has Eight Opinions</h3><p class="age">Ages 4–7</p>
+        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HS3DJ1TC" aria-label="View Octopus Has Eight Opinions on Amazon US">Amazon US</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HS3DJ1TC" aria-label="View Octopus Has Eight Opinions on Amazon UK">Amazon UK</a></div>
         <p>Otto the octopus has eight arms, and every arm has its own opinion. On Picture Day they all want something different — until the quietest arm, Fig, has the best idea of all. A funny read-aloud about listening to every voice.</p>
-        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HS3DJ1TC" aria-label="View Octopus Has Eight Opinions on Amazon">View on Amazon</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HS3DJ1TC" aria-label="View Octopus Has Eight Opinions on Amazon UK">Amazon UK</a></div>
       </div>
     </article>
-    <article class="card">
+    <article class="card" id="luna">
       <img src="images/luna.jpg" width="512" height="520" loading="lazy" decoding="async" alt="Luna and the Lost Colors cover">
       <div class="card-body">
         <h3>Luna and the Lost Colors</h3>
+        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HRDPYQX5" aria-label="View Luna and the Lost Colors on Amazon US">Amazon US</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HRDPYQX5" aria-label="View Luna and the Lost Colors on Amazon UK">Amazon UK</a></div>
         <p>The colours have vanished from Luna's world, stolen by the Shadow Mist. With her jar of light and her friends Momo and Owlina, Luna journeys to bring every colour home. A gentle bedtime story about courage and kindness.</p>
-        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HRDPYQX5" aria-label="View Luna and the Lost Colors on Amazon">View on Amazon</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HRDPYQX5" aria-label="View Luna and the Lost Colors on Amazon UK">Amazon UK</a></div>
       </div>
     </article>
-    <article class="card">
+    <article class="card" id="tilly">
       <img src="images/tilly.jpg" width="511" height="520" loading="lazy" decoding="async" alt="Tilly and The Rain That Took the Wrong Turn cover">
       <div class="card-body">
         <h3>Tilly and The Rain That Took the Wrong Turn</h3>
+        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HQ7GZ7JH" aria-label="View Tilly and The Rain That Took the Wrong Turn on Amazon US">Amazon US</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HQ7GZ7JH" aria-label="View Tilly and The Rain That Took the Wrong Turn on Amazon UK">Amazon UK</a></div>
         <p>The rain is running the wrong way — straight towards the ants' home under the old oak. Tilly, Milo and Auntie Ada must listen to each other and dig a winding channel to save the colony. A woodland adventure about friendship and working together.</p>
-        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HQ7GZ7JH" aria-label="View Tilly and The Rain That Took the Wrong Turn on Amazon">View on Amazon</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HQ7GZ7JH" aria-label="View Tilly and The Rain That Took the Wrong Turn on Amazon UK">Amazon UK</a></div>
       </div>
     </article>
-    <article class="card">
+    <article class="card" id="pip">
       <img src="images/pip.jpg" width="347" height="520" loading="lazy" decoding="async" alt="Pip and the Woodland Trouble cover">
       <div class="card-body">
         <h3>Pip and the Woodland Trouble</h3>
+        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HPT14ZQR" aria-label="View Pip and the Woodland Trouble on Amazon US">Amazon US</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HPT14ZQR" aria-label="View Pip and the Woodland Trouble on Amazon UK">Amazon UK</a></div>
         <p>Pip the squirrel has one big idea — and it breaks the bridge. Telling the truth is the hardest part, but with Clover and Bramble beside him, Pip learns that honesty and teamwork can fix almost anything.</p>
-        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HPT14ZQR" aria-label="View Pip and the Woodland Trouble on Amazon">View on Amazon</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HPT14ZQR" aria-label="View Pip and the Woodland Trouble on Amazon UK">Amazon UK</a></div>
       </div>
     </article>
-    <article class="card">
+    <article class="card" id="balloon">
       <img src="images/balloon.jpg" width="417" height="520" loading="lazy" decoding="async" alt="The Magical Red Balloon Adventure cover">
       <div class="card-body">
         <h3>The Magical Red Balloon Adventure</h3><p class="age">Ages 3–5</p>
+        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HQMJGKTB" aria-label="View The Magical Red Balloon Adventure on Amazon US">Amazon US</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HQMJGKTB" aria-label="View The Magical Red Balloon Adventure on Amazon UK">Amazon UK</a></div>
         <p>Tommy chases his bright red balloon into a magical forest — and finds a lost little rabbit named Luna. Helping her home turns out to matter more than the balloon. A kind, magical first read-aloud about friendship.</p>
-        <div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HQMJGKTB" aria-label="View The Magical Red Balloon Adventure on Amazon">View on Amazon</a><a class="btn ghost" href="https://www.amazon.co.uk/dp/B0HQMJGKTB" aria-label="View The Magical Red Balloon Adventure on Amazon UK">Amazon UK</a></div>
       </div>
     </article>
   </div>
