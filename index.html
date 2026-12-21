@@ -33,11 +33,14 @@
   h1{font-size:2.6rem;line-height:1.15;margin:16px 0 12px}
   .sub{font-size:1.15rem;opacity:.92;max-width:620px;margin:0 auto}
   .rule{width:90px;height:3px;background:var(--gold);margin:28px auto;border:none}
-  .promo{display:block;text-align:center;text-decoration:none;color:var(--cream);
-         background:rgba(212,175,105,.12);border:1px solid var(--gold);border-radius:999px;
+  .promo{display:block;text-align:center;color:var(--cream);
+         background:rgba(212,175,105,.12);border:1px solid var(--gold);border-radius:24px;
          padding:14px 22px;margin:8px auto 0;max-width:680px;font-size:1.05rem}
   .promo strong{color:var(--gold)}
-  .promo:hover{background:rgba(212,175,105,.2)}
+  .promo-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+  .promo-links a{background:var(--gold);color:#1d2b3a;text-decoration:none;font-weight:bold;
+         padding:10px 18px;border-radius:999px;font-family:Helvetica,Arial,sans-serif}
+  .promo-links a:hover{opacity:.88}
   h2{font-size:1.9rem;text-align:center;margin:48px 0 8px}
   .lede{text-align:center;opacity:.9;max-width:640px;margin:0 auto 28px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
@@ -74,7 +77,9 @@
     <p class="sub">Illustrated read-aloud stories from HJ Story Studio — magical bedtime tales,
     funny read-alouds and gentle adventures. Paperback and Kindle on Amazon.</p>
     <hr class="rule">
-    <a class="promo" href="https://www.amazon.co.uk/dp/B0HS3DJ1TC"><strong>Octopus Has Eight Opinions</strong> — free on Kindle 26–30 December</a>
+    <div class="promo"><strong>Octopus Has Eight Opinions</strong> — Coming 26-30 Dec (Pacific): FREE on Kindle, ages 4-7
+      <span class="promo-links"><a href="https://www.amazon.com/dp/B0HRKJG9Y6" aria-label="Octopus Has Eight Opinions Kindle edition on Amazon US">Kindle — Amazon US</a><a href="https://www.amazon.co.uk/dp/B0HRKJG9Y6" aria-label="Octopus Has Eight Opinions Kindle edition on Amazon UK">Kindle — Amazon UK</a></span>
+    </div>
   </header>
   <main>
 
